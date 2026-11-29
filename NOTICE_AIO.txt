@@ -1,0 +1,3 @@
+ComfyUI-H3-CAB-Sampler — копия плагина из https://github.com/ByronLeeeee/ComfyUI-MiniMax-H3-Optimization-Suite (plugins/ComfyUI-H3-CAB-Sampler), коммит de62f42e0f597c23cb44abca0940a6a89089bad5, лицензия MIT (LICENSE). Без изменений кода.
+Зависимости: только torch и ComfyUI (pip не нужен).
+Узел: H3CABSampler («H3 CAB Low-Step Sampler») -> SAMPLER для SamplerCustomAdvanced; расписание — штатный BasicScheduler simple (= stock_simple).
